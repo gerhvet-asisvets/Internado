@@ -13,3 +13,4 @@
 - Al pedir que se verifique un borrador que solo existe en la conversación, hay que pegar en el despacho el texto completo de cada diapositiva. Si no, el verificador deja huecos (pasó con D15).
 - Asignar los IDs DOC en la OT de normativa, para que el especialista no tenga que dejarlos "pendientes".
 - Si la charla es al día siguiente, proponer pronto que el diseño se haga directamente desde el esquema y dejar el documento de apoyo y el guion para después.
+- Al evaluar diapositivas, revisar cada una a tamaño completo, sobre todo el borde inferior: en la hoja de contactos reducida no se vio una línea de créditos cortada en D7 (EV-2026-023), que sí detectó un control automático por palabras.

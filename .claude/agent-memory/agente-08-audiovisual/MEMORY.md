@@ -76,3 +76,15 @@
 - No superponer una caja de texto sobre una forma del flujo (en D25 tapó el tercer paso). Revisar el render antes de subir.
 - Las cajas de texto "laterales" al lado de un diagrama se solapan si el diagrama crece; ponerlas debajo con y calculada.
 - Un esquema con mucho texto normativo literal no cabe a 24 pt: declararlo en riesgos y ofrecer pasar texto a las notas, en vez de recortar calificativos.
+
+## OT-2026-025 (exportación a .pptx de las diapositivas aprobadas, ACT-2026-003)
+
+### Técnicas que funcionaron
+- Exportar un Slides a .pptx: `download_file_content` con exportMimeType pptx y subir ese mismo archivo con `disableConversionToGoogleType: true`. Comprobar con `cmp` que el archivo subido es el exportado y que los bytes coinciden con la respuesta de Drive.
+- Comparar el .pptx exportado con el .pptx de referencia de la OT anterior (texto, notas y número de imágenes por diapositiva) con python-pptx. Si coinciden, la conversión no perdió contenido.
+- Detector de recortes: buscar cada palabra de cada diapositiva del pptx en el pdftotext de su página (en el PDF de Slides y en el de LibreOffice). Una palabra ausente indica texto fuera del borde. Así apareció en D7 una línea de créditos cortada que la revisión visual a 60 ppp no había detectado.
+- Las fuentes no se incrustan en el pptx que exporta Slides (no lleva ppt/fonts). Hay que declararlo y pedir que se pruebe en el equipo del proyector.
+
+### Errores que hay que evitar
+- Las cajas de créditos al pie, de varias líneas a 12 pt, pueden salirse del borde inferior. Revisar siempre la última línea de cada pie, en el render a 90-100 ppp o con el detector de palabras, antes de entregar la versión original.
+- handoff_validator_v2 da la advertencia "formato fuera del catálogo" con 'pptx'. Es aceptable, pero hay que declararlo.
