@@ -88,3 +88,15 @@
 ### Errores que hay que evitar
 - Las cajas de créditos al pie, de varias líneas a 12 pt, pueden salirse del borde inferior. Revisar siempre la última línea de cada pie, en el render a 90-100 ppp o con el detector de palabras, antes de entregar la versión original.
 - handoff_validator_v2 da la advertencia "formato fuera del catálogo" con 'pptx'. Es aceptable, pero hay que declararlo.
+
+## OT-2026-026 (v1.1, corrección de maquetación en una diapositiva, ACT-2026-003)
+
+### Técnicas que funcionaron
+- Regenerar la versión aprobada con el script de la OT original y aplicar el mismo posproceso (fijar Arial en ppt/theme/*.xml, guardado ahora como fixtheme.py). Así sale idéntica parte a parte; sin el posproceso solo diferían theme1 y theme2.
+- Para que un pie de créditos quepa: medir su altura con need() a 12 pt, colocar la caja de modo que su borde inferior quede a 7,42 in o menos y reducir la fila de fotos con la misma función image() (mantiene la proporción y centra la imagen en la celda). No hace falta tocar el texto.
+- Para que un rótulo que sobresale de su caja quepa sin cambiar el texto: bajar 1 pt el cuerpo y centrarlo con tagw(). La anchura que da PIL coincide con la del render de Slides.
+- Controles: el detector de palabras con pdftotext da 0 faltantes en la versión corregida y 13 en la anterior, lo que sirve de control positivo. `pdftotext -bbox` da las coordenadas exactas del texto para demostrar que queda dentro de la caja o de la página.
+- El pptx exportado desde Slides renumera ppt/media. Las imágenes deben compararse por sha256, no por el nombre de la parte.
+
+### Errores que hay que evitar
+- El pie de texto de la propia captura de comparación se salía por la derecha. Medir con textlength (assert) cada línea de las anotaciones en PIL.
