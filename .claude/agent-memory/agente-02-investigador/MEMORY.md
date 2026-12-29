@@ -45,3 +45,12 @@
 - Un script propio de E-utilities (esearch + efetch, DOI de PubmedData/ArticleIdList, lista completa de autores) evitó los límites de la herramienta PubMed y dio autores completos para la tabla de referencias.
 - El anexo con varias pestañas se sube como xlsx (openpyxl) con conversión a Google Sheets; se comprueba leyendo una fila.
 - Si el esquema a verificar no existe como archivo, verificar los temas de la OT y declararlo como limitación.
+
+## Lecciones de OT-2026-027 (incorporar un manual de industria a la base de consulta)
+- El PDF del manual Aviagen de miopatías (2023, ES) se descarga directo con curl desde aviagen.com (HTTP 200, texto nativo, 56 p.). Pesa unos 4,2 MB: supera el límite de carga de unos 3 MB, así que no se sube; se deja el enlace oficial y se registra accion=error.
+- La página impresa coincidía con la del PDF; comprobarlo siempre antes de citar páginas (pdftotext sin -layout y partir por salto de página).
+- El aviso legal de aviagen.com ("Legal Statements and Disclaimers") limita los extractos al uso personal y prohíbe el uso público sin permiso escrito: no reproducir sus figuras ni tarjetas en charlas.
+- El validador de HANDOFF exige AAAA-MM-DD en cualquier clave llamada fecha_emision, también dentro de datos. Si solo hay año, usar otra clave (p. ej., fecha_emision_columna) y explicarlo.
+- Los manuales de industria mezclan artículos revisados por pares con ensayos internos no publicados y suavizan datos incómodos. Ejemplo: Aviagen dice que los consumidores nunca consideraron inaceptable la estriación blanca, pero el resumen de Kuttappan 2012a dice que más del 50 % no compraría. Cotejar con el resumen original en PubMed.
+- Cifras genéticas de pechuga: Bailey 2015 (h2 de pechuga de madera menor de 0,1) y Bailey 2020 (0,04 a 0,25 para todas las miopatías). No generalizar la de 2015.
+- El manual describe la miopatía pectoral profunda como bilateral por lo general; el informe de ACT-2026-003 decía "a menudo unilateral". Releer la fuente primaria antes de afirmar la lateralidad.
