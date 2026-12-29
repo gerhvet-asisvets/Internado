@@ -4,7 +4,7 @@ description: Procedimiento de AGENTE_06 para identificar, verificar y citar por 
 user-invocable: false
 ---
 
-# Normativa sanitaria de Panamá — v1.2
+# Normativa sanitaria de Panamá — v1.3
 
 ## Procedimiento
 1. Listar las normas candidatas a partir de la OT y de las fichas previas, consultando CONTROL_INTERNO/FUENTES_NORMATIVAS para no duplicar.
@@ -19,6 +19,7 @@ user-invocable: false
 
 ## Fuentes y accesos
 - **gacetaoficial.gob.pa** bloquea el acceso automático (anti-bots). Usar las mismas Gacetas desde el repositorio de la Procuraduría de la Administración (infojuridica.procuraduria-admon.gob.pa), citando ambas.
+- **Otros sitios que bloquean clientes automáticos (OT-2026-020):** fsis.usda.gov responde HTTP 403 a curl y a WebFetch. No intentar rodeos (espejos, archivos web). Buscar una reproducción oficial de otra autoridad pública (por ejemplo, Texas DSHS reproduce las directivas FSIS), citarla como tal y marcar la fuente federal pendiente de cotejo. Los PDF de woah.org sí se obtienen con WebFetch (el binario guardado se lee con pdftotext). El eCFR (API del versionador) sigue siendo la fuente primaria accesible del 9 CFR.
 - **Buscador de Infojurídica sin resultados:** localizar la ficha por su numsec en `norma_screen.php?numsec=N`. Los numsec son correlativos por fecha de Gaceta: probar valores cercanos a los de una norma de fecha conocida y ajustar hasta dar con el número de Gaceta. Citar el numsec hallado. Solo si así tampoco se encuentra, marcar la norma `pendiente_verificacion`; nunca suponer su vigencia.
 - **Derogación de artículos de un decreto modificatorio:** consultar la ficha del modificatorio y la de la norma modificada, porque la afectación puede figurar solo en la primera. Explicar que no revive el texto original y marcar como INTERPRETACION, pendiente de asesoría legal, el efecto sobre la norma de base.
 - **Textos escaneados (OCR):** confirmar cada número de artículo en el encabezado del propio artículo antes de citarlo. Las firmas leídas por OCR quedan sin verificar.
@@ -32,6 +33,7 @@ user-invocable: false
 - [ ] Codex, FSIS y 9 CFR presentados como referencia técnica, no como obligación en Panamá.
 - [ ] Las interpretaciones jurídicas están marcadas INTERPRETACION y recomiendan confirmar con asesoría legal.
 - [ ] Antes de declarar DATO_FALTANTE porque "no existe norma" para una especie o proceso, se abre la ficha de la norma antigua conocida y se leen sus "referencias posteriores": la vigente suele aparecer como "DEROGADO POR". Para RTCA: Panamá los adopta uno a uno por decreto (Ley 26/2013); que un RTCA exista en SIECA no implica que rija en Panamá.
+- [ ] Antes de declarar que la norma nacional "no menciona" una condición, buscar en el texto u OCR completo la raíz técnica (p. ej., "miopat", "pectoral"), no solo el nombre común. El DE 147/2022 no nombra la pechuga de madera, pero sí la "miopatía pectoral exudativa" (art. 43, num. 1, lit. h), con efecto de decomiso total.
 - [ ] Para cada especie se separa la autoridad de inocuidad en planta (DINACAVV) de la de sanidad animal y emergencias (MIDA-DINASA, Ley 23/1997 Título I), y se revisa si hay resoluciones de emergencia zoosanitaria del MIDA vigentes; si Infojurídica no registra su levantamiento, se marca pendiente_verificacion.
 - [ ] No se dividen PDF escaneados grandes con pdfunite (multiplica el tamaño): se deja el enlace oficial.
 - [ ] Copias oficiales de más de unos 3 MB: se deja el enlace y se registra el error.
@@ -40,3 +42,4 @@ user-invocable: false
 ## Lecciones
 - **ACT-2026-001 (HACCP carnes):** el art. 126 del DE 8/2026 derogó los arts. 10 y 11 del DE 81/2003 (validación y auditoría HACCP anual). Vigente: inspección periódica según riesgo (DE 8/2026, art. 88). El DE 99/2022 está derogado íntegro. Infojurídica no registra modificatorias del DE 71/2023 ni del DE 6/2024 al 2026-11-15. La ficha del DE 352/2001 no refleja la derogación de 2026. La competencia de la DINACAVV viene de la Ley 430/2024.
 - **Norma nacional de aves** (ACT-2026-002): es el DE 147 de 29-12-2022 (MINSA, G.O. 29691-C), vigente, que derogó el DE 368/1995 y el DE 64/1996 (art. 135). En ACT-2026-001 se declaró DATO_FALTANTE por no haber revisado las referencias posteriores del DE 368.
+- **Defectos de calidad en aves** (ACT-2026-003): la norma de calidad del producto es el DGNTI-COPANIT 33-2007 (Res. 650/2007, MICI), apartados 5.1 y 5.2. La DINACAVV es competente también en calidad (Ley 430/2024, art. 17). La APA (Ley 206/2021) solo tramita comercio exterior y sustituyó a la AUPSA (art. 41). La Gaceta 25936 está escaneada (52 págs.); el COPANIT ocupa aproximadamente las págs. 3 a 12.

@@ -1,5 +1,14 @@
 # Registro de cambios del sistema
 
+## 2.9 — 2026-12-28
+- **Skills mejoradas con 12 propuestas_skill aprobadas por el SUPERVISOR (2026-12-28), de ACT-2026-003 (charla sobre pechuga de madera):**
+  - normativa-panama v1.3 (HO-2026-020): sitios que bloquean clientes automáticos (FSIS, woah.org) y uso de reproducciones oficiales; checklist de búsqueda por raíz técnica antes de declarar que una norma "no menciona" algo; lección sobre defectos de calidad en aves (COPANIT 33-2007, competencia DINACAVV, APA).
+  - charlas-educativas v1.3 (HO-2026-021 y 023): procedimiento de esquema previo con tabla de minutos comprobada por script, tabla de correspondencia y tabla de redistribución con marca [nuevo vX.Y]; objetivos como capacidades cuando no hay cuestionario; checklist de algoritmos de decisión (criterios del informe, destinos solo de la ficha).
+  - investigacion-sanitaria v1.3 (HO-2026-022): checklist de cotejar las cifras de revisiones con el estudio original; lección sobre licencias e ids de figuras de PMC.
+  - diseno-audiovisual v1.3 (HO-2026-024): descarga de figuras desde el PMC Open Access Subset; excepción declarada de 16-20 pt en diapositivas densas, con prueba en proyector.
+- Descartadas: el reparto de 35 minutos con cuestionarios (HO-2026-021; el SUPERVISOR los quitó) y el procedimiento para verificar un esquema sin archivo (HO-2026-022; fue un fallo de despacho del Coordinador, anotado en su memoria).
+- CONTRATO_COMUN sin cambios (sigue en 2.2).
+
 ## 2.8 — 2026-11-20
 - **Evaluación:** OT-2026-005 aprobada por el Coordinador (EV-2026-018, 10/10) y cerrada por el SUPERVISOR (2026-11-20). Formatos de entregable fuera de plantilla: siguen como aviso (decisión del SUPERVISOR).
 - **Skills mejoradas con 17 propuestas_skill aprobadas por el SUPERVISOR (2026-11-20):**

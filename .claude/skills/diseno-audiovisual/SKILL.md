@@ -4,7 +4,7 @@ description: Procedimiento de AGENTE_08 para producir diapositivas diseñadas (p
 user-invocable: false
 ---
 
-# Diseño audiovisual — v1.2
+# Diseño audiovisual — v1.3
 
 ## Flujo técnico que funcionó (ACT-2026-001)
 - **Diapositivas:**
@@ -29,6 +29,7 @@ user-invocable: false
   3. Comparar las partes del paquete (solo deben diferir slideN.xml y notesSlideN.xml de las diapositivas cambiadas), el texto, las notas, la geometría y los píxeles de las exportaciones PDF de Slides de ambas versiones.
   4. Subir una captura lado a lado de las diapositivas cambiadas. Las marcas de verificación se dibujan como forma libre, no con glifos.
 - **Material derivado de documentos aprobados (OT-2026-015):** generar el contenido desde una lista estructurada en la que cada afirmación lleva su sección de origen y uno o más fragmentos literales de la fuente. Un validador busca cada fragmento en el texto exportado de la fuente (text/plain, espacios normalizados) y otro comprueba en el pdftotext del PDF que los bloques copiados aparecen completos. La tabla de fidelidad se genera desde la misma lista, no a mano.
+- **Figuras de PubMed Central (OT-2026-024):** si las páginas de figura de PMC o Europe PMC piden verificación de navegador, descargar los mismos archivos del PMC Open Access Subset de la NCBI: listar `https://pmc-oa-opendata.s3.amazonaws.com/?list-type=2&prefix=PMCnnnnnnn.` y bajar `<PMCID>.<versión>/<archivo>.jpg`. El `<PMCID>.<versión>.json` trae license_code, DOI y cita para la hoja de créditos. El nombre del archivo sale del atributo xlink:href de `<graphic>` dentro de `<fig id=...>` en el XML del mismo directorio.
 - **Audio:** herramientas ElevenLabs, si están conectadas. El conector restringido no genera video ni imagen.
 
 ## Checklist
@@ -38,6 +39,7 @@ user-invocable: false
 - [ ] Hoja de créditos con el origen y la licencia de cada imagen e ícono.
 - [ ] Revisar visualmente la conversión a Google Slides, no solo el texto (procedimiento de verificación de arriba).
 - [ ] Cada rótulo conserva los calificativos que el público verifica (vigente, firmado, deficiente, justificado, uno mismo). Si no cabe a 24 pt, se rediseña la forma; no se recorta el texto.
+- [ ] Diapositivas densas (excepción aprobada por el SUPERVISOR el 2026-12-28): si el esquema aprobado pone en pantalla más texto del que cabe a 24 pt aun rediseñando, bajar a 16-20 pt solo en esas diapositivas, declarar en el HANDOFF cuáles y con qué cuerpo, pedir que se prueben en el proyector y proponer como alternativa pasar texto a las notas. Calcular la altura de cada caja con una función need() (PIL y LiberationSans, alto de línea 1,15-1,2) y apilar las cajas con esa altura.
 - [ ] Los ejemplos ficticios ilustran exactamente las reglas que enuncia la diapositiva.
 - [ ] Impresos: 3 mm de sangrado si hay fondo a sangre; solapa interior 2-3 mm más corta en plegado en rodillo; fuentes incrustadas como TrueType u OpenType (no Type 3) y declaradas con @font-face en la maqueta HTML.
 - [ ] En la exportación de Google Slides, ninguna unidad (°C, %, mm) queda partida al final de línea: Slides corta después de "°" aunque haya espacio de no separación. Si ocurre, mover el salto (párrafo propio o ancho de caja distinto), no cambiar el texto aprobado.
