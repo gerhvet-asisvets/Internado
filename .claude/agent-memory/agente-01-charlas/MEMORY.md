@@ -21,3 +21,21 @@
 - Para comprobar el reparto de claves, escribirlo en la hoja del expositor (letra y porcentaje) en el momento de redactar.
 - Cifras técnicas: Cornell LII (9 CFR) y govinfo (Federal Register en HTML) se leen bien desde el entorno con curl más un extractor de texto.
 - La sesión puede cortarse por el límite de uso: dejar los borradores en el scratchpad antes de subir nada y, al retomar, buscar en la carpeta los archivos _v1.x ya creados para no duplicarlos.
+
+## Lecciones de la OT de esquema previo (pechuga de madera, dic 2026)
+- Cuando el SUPERVISOR quiere aprobar el esquema antes de las diapositivas, el producto es un Doc corto: objetivos, mensajes por bloque con código de fuente (F§n de la ficha, I§n del informe), secuencia, transición, tabla de diapositivas con fila TOTAL y línea de comprobación de la suma, tabla de correcciones aplicadas por diapositiva, vacíos y decisiones como opciones A/B/C.
+- Conservar la numeración de las diapositivas que ya revisaron otros agentes; renumerar solo las que siguen a la eliminada. Así el Coordinador coteja cada corrección por número.
+- Algoritmos de decisión: los criterios salen del informe de AGENTE_02 y los destinos solo de la ficha de AGENTE_06. Los anexos del investigador pueden traer destinos de manuales previos que la ficha no verificó: listarlos como "no incluidos".
+- Cuadre de 35 min sin ejercicio: apertura 1,5; PRE 3; contenido 24,5; conclusiones 1; preguntas 2; POST 3.
+- Al sumar minutos con un script sobre el markdown, filtrar solo la sección de la tabla de diapositivas: otras tablas con filas "D1..." inflan el conteo.
+- El reloj del sistema puede ir por detrás de las horas que anota el Coordinador; registrar la hora real y declararlo en riesgos del HANDOFF.
+- El validador de HANDOFF está en herramientas/handoff-validator/handoff_validator_v2.py; usarlo antes de subir el YAML.
+
+## Lecciones de la OT de esquema v1.1 (pechuga de madera, dic 2026)
+- Al quitar cuestionarios, el tiempo liberado se justifica con una tabla de redistribución (minutos, diapositiva, prioridad, sección de la fuente) y se marca cada contenido añadido con [nuevo vX.Y]: así el Coordinador comprueba que no hay afirmaciones nuevas.
+- Colocar la diapositiva nueva donde las siguientes recuperen su número anterior (se quitó la D4 y se añadió D21: D22 a D30 conservaron número). Dar siempre la tabla de correspondencia y avisar que las etiquetas F§5-Dnn e I§8-Dnn usan la numeración vieja.
+- Cuadre de 35 min sin cuestionarios ni ejercicio que funcionó: apertura 1,5; patología 7; diferencial 6,5; salud pública 4,5; legal 8; comercial 4; conclusiones 1; preguntas 2; referencias y créditos 0,5.
+- Contenido legal extra que la ficha ya tenía y no se había usado: vocabulario del dictamen (apto, retenido, no comestible), ruta del decomiso, retención de lote y faltas del acta. Revisar la tabla normativa completa de la ficha antes de pedir más fuentes.
+- El Coordinador puede mandar datos nuevos a mitad de la OT (fecha y lugar): aplicarlos antes de subir y anotarlos en la tabla de cambios como dato recibido durante la OT.
+- Si la charla es inminente, declararlo en riesgos del HANDOFF: el circuito esquema, aprobación, documento de apoyo y diapositivas no cabe en un día sin priorizar.
+- Decisión "no incluir" un tema: aplicarla de forma estricta (quitar también las frases sueltas) y declarar en riesgos que es reversible.
