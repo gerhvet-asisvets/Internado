@@ -32,3 +32,13 @@ Sin enlaces de Drive, IDs ni datos personales: este archivo está en un reposito
 - DE 71 art. 20: la etiqueta lleva la fecha de empaque, no la de sacrificio (esta va en el documento del distribuidor, art. 36).
 - Derogación de artículos modificatorios (DE 8/2026 art. 126 sobre DE 81/2003 arts. 10 y 11): la ficha del DE 352 en Infojurídica no la refleja. Consultar siempre las dos fichas y presentar el efecto como INTERPRETACION.
 - Los materiales que circulan sin el expositor (trípticos) deben repetir la reserva de "pendiente de criterio jurídico".
+
+## Lecciones de ACT-2026-003 (pechuga de madera, OT-2026-020)
+- El DE 147/2022 no nombra la pechuga de madera, pero sí la "miopatía pectoral exudativa" (art. 43, num. 1, lit. h, decomiso total), sin definirla. Buscar siempre la raíz técnica ("miopat", "pectoral") en el OCR, no solo el nombre común.
+- Criterio general para lo no previsto: DE 147, art. 42 (prevalece el MV oficial) y art. 43, num. 2, lits. a, e y f.
+- Calidad del pollo: DGNTI-COPANIT 33-2007 (Res. 650/2007), apartados 5.1 y 5.2 (5.2.2: músculo firme y elástico). No hay grados por textura. Está en las págs. 3 a 12 de la G.O. 25936 (escaneada, 52 págs.).
+- La competencia de la DINACAVV incluye la calidad (Ley 430, art. 17). APA = Ley 206/2021 (numsec 56108): solo trámites de comercio exterior; sustituyó a la AUPSA. DE 57/2024 (numsec 62543) reglamenta la inspección de alimentos importados.
+- FSIS: fsis.usda.gov devuelve 403 a curl y a WebFetch. No intentar rodeos por archivos web (el sistema de permisos los deniega). La directiva estatal de Texas DSHS (MSA 6100.3 Rev. 1) reproduce la 6100.3 y sí se descarga con WebFetch (el binario se guarda y se lee con pdftotext).
+- FSIS 6100.3, cap. VII sec. I: el tejido inflamatorio asociado a la pechuga de madera es adulterado y se recorta; la estriación blanca sola es calidad. No aceptar la premisa "solo calidad, no inocuidad" sin matizar.
+- woah.org bloquea curl (403), pero WebFetch obtiene el PDF del capítulo. El PDF de FAO del Codex CXC 58 tiene fragmentos con letras desplazadas una posición: descodificar restando 1 al carácter.
+- tesseract no viene instalado en contenedores nuevos: apt-get install tesseract-ocr tesseract-ocr-spa (unos 2 min).

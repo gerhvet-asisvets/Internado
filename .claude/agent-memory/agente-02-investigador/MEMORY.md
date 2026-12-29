@@ -35,3 +35,13 @@
 - Integrar solo las normas del dossier aprobado de AGENTE_06 y releer en el OCR los artículos con cifras. Cuando un hallazgo no está nombrado en la lista legal de decomisos, marcar la correspondencia como INTERPRETACION.
 - En la matriz de peligros, la inspección oficial no entra en el árbol P1-P4 del operador (si entra, aparecen celdas no binarias).
 - Repetir al inicio del material las reservas de interpretación del dossier y el aviso de que el dictamen es del MV oficial.
+
+## Lecciones de ACT-2026-003 (pechuga de madera, OT-2026-022)
+- Revisiones de acceso abierto con texto completo en PMC muy útiles para miopatías de pechuga: Soglia y col. 2021 (mecanismos), Barbut y col. 2024 (cadena, cifras de industria, prevención), Huang y Ahn 2018 (incidencias, diferencial con PSE y miopatía pectoral profunda), Baldi y col. 2021 (carne espagueti), Alnahhas y col. 2023 (hipoxia). La revisión de Caldas-Cueva y Owens 2020 (J Anim Sci) no entrega el XML: solo resumen.
+- Error encontrado en una revisión: Huang y Ahn 2018 atribuyen a Kuttappan 2012 un dato de consumidores sobre pechuga de madera; el original es solo de estriación blanca. Cotejar siempre la cifra con el estudio original.
+- Separar siempre lesión (degeneración, fibrosis) de causa (hipoxia y demás son hipótesis). La deficiencia de selenio o vitamina E no explica ni previene la pechuga de madera (Sihvo 2017; Kuttappan 2012).
+- Las pérdidas económicas citadas (200 a más de 1000 millones de USD) son de Norteamérica y secundarias. No hay datos de Panamá ni de Centroamérica en PubMed ni en la web; el único estudio regional (UCR y UNAM) usó aves criadas en México y se republicó en Engormix con la tabla como imagen.
+- Figuras para charlas: leer la licencia en el XML de PMC (license_ref) y el id de cada figura; la URL es pmc.ncbi.nlm.nih.gov/articles/<PMCID>/figure/<id>/. La página pide verificación de navegador a curl y responde 200 incluso con un id inexistente: no sirve para comprobar.
+- Un script propio de E-utilities (esearch + efetch, DOI de PubmedData/ArticleIdList, lista completa de autores) evitó los límites de la herramienta PubMed y dio autores completos para la tabla de referencias.
+- El anexo con varias pestañas se sube como xlsx (openpyxl) con conversión a Google Sheets; se comprueba leyendo una fila.
+- Si el esquema a verificar no existe como archivo, verificar los temas de la OT y declararlo como limitación.
