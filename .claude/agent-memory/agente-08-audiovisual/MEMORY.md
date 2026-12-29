@@ -62,3 +62,17 @@
 - Una tabla pequeña dentro de una cuadrícula de dos columnas parte las cifras ("≥ 8" / "h"): usar table-layout fixed y white-space nowrap en los valores.
 - No usar `rm` con comodines relativos después de `cd`: el control de seguridad lo bloquea. Escribir los archivos nuevos con otro nombre o usar rutas absolutas en Python.
 - Los glifos ✓ ▶ ◆ ■ no están en Carlito; usar formas en CSS o SVG.
+
+## OT-2026-024 (diapositivas de 30 láminas con figuras de PMC, ACT-2026-003)
+
+### Técnicas que funcionaron
+- Figuras de PubMed Central: las páginas de figura de PMC y de Europe PMC devuelven "Just a moment..." (verificación de navegador). El PMC Open Access Subset (repositorio público `pmc-oa-opendata` en S3, sin credenciales) trae los JPG originales: listar `?list-type=2&prefix=PMCnnnnnnn.` y bajar `<PMCID>.<v>/<archivo>.jpg`. El `<PMCID>.<v>.json` trae license_code, DOI y cita. El nombre del archivo sale de `<graphic xlink:href>` dentro de `<fig id=...>` del XML (o del fullTextXML de la API REST de Europe PMC, que sí responde).
+- Notas del expositor con texto literal: cargar el esquema exportado a text/plain como lista de líneas y armar cada nota con las líneas de los mensajes clave (función L(n...)). Así las notas son literales por construcción.
+- Altura de caja calculada con need() (PIL y LiberationSans) y cajas apiladas con esa altura: resolvió los solapamientos de diapositivas densas. La medida a 1,15-1,2 es conservadora: Slides y LibreOffice ocupan menos.
+- Control automático de fidelidad: cada número de la pantalla tiene que aparecer en el texto de las fuentes (esquema, informe, ficha); y los títulos se comparan literalmente con la tabla del esquema.
+- La conversión pptx a Slides fue fiel a la primera: formas nativas, flechas con tailEnd, triángulos rotados y rótulos en rectángulos redondeados se conservan.
+
+### Errores que hay que evitar
+- No superponer una caja de texto sobre una forma del flujo (en D25 tapó el tercer paso). Revisar el render antes de subir.
+- Las cajas de texto "laterales" al lado de un diagrama se solapan si el diagrama crece; ponerlas debajo con y calculada.
+- Un esquema con mucho texto normativo literal no cabe a 24 pt: declararlo en riesgos y ofrecer pasar texto a las notas, en vez de recortar calificativos.
